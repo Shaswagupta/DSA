@@ -87,6 +87,7 @@ hello
 | [0002-add-two-numbers](https://github.com/Shaswagupta/DSA/tree/main/0002-add-two-numbers/) | Medium |
 | [0007-reverse-integer](https://github.com/Shaswagupta/DSA/tree/main/0007-reverse-integer/) | Medium |
 | [0013-roman-to-integer](https://github.com/Shaswagupta/DSA/tree/main/0013-roman-to-integer/) | Easy |
+| [0029-divide-two-integers](https://github.com/Shaswagupta/DSA/tree/main/0029-divide-two-integers/) | Medium |
 | [0043-multiply-strings](https://github.com/Shaswagupta/DSA/tree/main/0043-multiply-strings/) | Medium |
 | [0050-powx-n](https://github.com/Shaswagupta/DSA/tree/main/0050-powx-n/) | Medium |
 | [0066-plus-one](https://github.com/Shaswagupta/DSA/tree/main/0066-plus-one/) | Easy |
@@ -290,6 +291,7 @@ hello
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0029-divide-two-integers](https://github.com/Shaswagupta/DSA/tree/main/0029-divide-two-integers/) | Medium |
 | [0078-subsets](https://github.com/Shaswagupta/DSA/tree/main/0078-subsets/) | Medium |
 | [0191-number-of-1-bits](https://github.com/Shaswagupta/DSA/tree/main/0191-number-of-1-bits/) | Easy |
 | [0342-power-of-four](https://github.com/Shaswagupta/DSA/tree/main/0342-power-of-four/) | Easy |
