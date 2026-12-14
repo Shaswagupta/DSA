@@ -9,6 +9,7 @@ hello
 | [0033-search-in-rotated-sorted-array](https://github.com/Shaswagupta/DSA/tree/main/0033-search-in-rotated-sorted-array/) | Medium |
 | [0055-jump-game](https://github.com/Shaswagupta/DSA/tree/main/0055-jump-game/) | Medium |
 | [0066-plus-one](https://github.com/Shaswagupta/DSA/tree/main/0066-plus-one/) | Easy |
+| [0078-subsets](https://github.com/Shaswagupta/DSA/tree/main/0078-subsets/) | Medium |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/Shaswagupta/DSA/tree/main/0081-search-in-rotated-sorted-array-ii/) | Medium |
 | [0088-merge-sorted-array](https://github.com/Shaswagupta/DSA/tree/main/0088-merge-sorted-array/) | Easy |
 | [0152-maximum-product-subarray](https://github.com/Shaswagupta/DSA/tree/main/0152-maximum-product-subarray/) | Medium |
@@ -289,6 +290,7 @@ hello
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0078-subsets](https://github.com/Shaswagupta/DSA/tree/main/0078-subsets/) | Medium |
 | [0191-number-of-1-bits](https://github.com/Shaswagupta/DSA/tree/main/0191-number-of-1-bits/) | Easy |
 | [0342-power-of-four](https://github.com/Shaswagupta/DSA/tree/main/0342-power-of-four/) | Easy |
 | [0389-find-the-difference](https://github.com/Shaswagupta/DSA/tree/main/0389-find-the-difference/) | Easy |
@@ -453,4 +455,8 @@ hello
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1447-simplified-fractions](https://github.com/Shaswagupta/DSA/tree/main/1447-simplified-fractions/) | Medium |
+## Backtracking
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0078-subsets](https://github.com/Shaswagupta/DSA/tree/main/0078-subsets/) | Medium |
 <!---LeetCode Topics End-->
