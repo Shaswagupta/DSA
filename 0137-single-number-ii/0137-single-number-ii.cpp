@@ -1,12 +1,12 @@
 class Solution {
 public:
     int singleNumber(vector<int>& nums) {
-        map <int , int > a;
-        for (int i = 0 ; i < nums.size() ; i++ ){
-            a[nums[i]]++ ;
+        int one = 0 , two = 0 ;
+        for (int i = 0; i < nums.size(); i++) {
+            one = (one ^ nums[i] ) & ~ two ;
+            two  = (two  ^ nums[i] ) & ~ one ;
         }
-        for (auto it : a ){
-            if( it.second == 1 ) return it.first;
-        }
-    return 0 ;}
+        
+        return one;
+    }
 };
