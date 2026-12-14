@@ -294,6 +294,7 @@ hello
 | [0389-find-the-difference](https://github.com/Shaswagupta/DSA/tree/main/0389-find-the-difference/) | Easy |
 | [0645-set-mismatch](https://github.com/Shaswagupta/DSA/tree/main/0645-set-mismatch/) | Easy |
 | [1486-xor-operation-in-an-array](https://github.com/Shaswagupta/DSA/tree/main/1486-xor-operation-in-an-array/) | Easy |
+| [2220-minimum-bit-flips-to-convert-number](https://github.com/Shaswagupta/DSA/tree/main/2220-minimum-bit-flips-to-convert-number/) | Easy |
 ## Enumeration
 | Problem Name | Difficulty |
 | ------- | ------- |
