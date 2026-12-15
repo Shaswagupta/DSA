@@ -247,6 +247,7 @@ hello
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0055-jump-game](https://github.com/Shaswagupta/DSA/tree/main/0055-jump-game/) | Medium |
+| [0397-integer-replacement](https://github.com/Shaswagupta/DSA/tree/main/0397-integer-replacement/) | Medium |
 | [0561-array-partition](https://github.com/Shaswagupta/DSA/tree/main/0561-array-partition/) | Easy |
 | [0605-can-place-flowers](https://github.com/Shaswagupta/DSA/tree/main/0605-can-place-flowers/) | Easy |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Shaswagupta/DSA/tree/main/0921-minimum-add-to-make-parentheses-valid/) | Medium |
@@ -260,6 +261,7 @@ hello
 | ------- | ------- |
 | [0055-jump-game](https://github.com/Shaswagupta/DSA/tree/main/0055-jump-game/) | Medium |
 | [0152-maximum-product-subarray](https://github.com/Shaswagupta/DSA/tree/main/0152-maximum-product-subarray/) | Medium |
+| [0397-integer-replacement](https://github.com/Shaswagupta/DSA/tree/main/0397-integer-replacement/) | Medium |
 | [0413-arithmetic-slices](https://github.com/Shaswagupta/DSA/tree/main/0413-arithmetic-slices/) | Medium |
 ## Sliding Window
 | Problem Name | Difficulty |
@@ -306,6 +308,7 @@ hello
 | [0260-single-number-iii](https://github.com/Shaswagupta/DSA/tree/main/0260-single-number-iii/) | Medium |
 | [0342-power-of-four](https://github.com/Shaswagupta/DSA/tree/main/0342-power-of-four/) | Easy |
 | [0389-find-the-difference](https://github.com/Shaswagupta/DSA/tree/main/0389-find-the-difference/) | Easy |
+| [0397-integer-replacement](https://github.com/Shaswagupta/DSA/tree/main/0397-integer-replacement/) | Medium |
 | [0645-set-mismatch](https://github.com/Shaswagupta/DSA/tree/main/0645-set-mismatch/) | Easy |
 | [1486-xor-operation-in-an-array](https://github.com/Shaswagupta/DSA/tree/main/1486-xor-operation-in-an-array/) | Easy |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/Shaswagupta/DSA/tree/main/2220-minimum-bit-flips-to-convert-number/) | Easy |
@@ -472,4 +475,8 @@ hello
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0078-subsets](https://github.com/Shaswagupta/DSA/tree/main/0078-subsets/) | Medium |
+## Memoization
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0397-integer-replacement](https://github.com/Shaswagupta/DSA/tree/main/0397-integer-replacement/) | Medium |
 <!---LeetCode Topics End-->
