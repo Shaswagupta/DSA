@@ -310,6 +310,7 @@ hello
 | [0389-find-the-difference](https://github.com/Shaswagupta/DSA/tree/main/0389-find-the-difference/) | Easy |
 | [0397-integer-replacement](https://github.com/Shaswagupta/DSA/tree/main/0397-integer-replacement/) | Medium |
 | [0645-set-mismatch](https://github.com/Shaswagupta/DSA/tree/main/0645-set-mismatch/) | Easy |
+| [0693-binary-number-with-alternating-bits](https://github.com/Shaswagupta/DSA/tree/main/0693-binary-number-with-alternating-bits/) | Easy |
 | [1486-xor-operation-in-an-array](https://github.com/Shaswagupta/DSA/tree/main/1486-xor-operation-in-an-array/) | Easy |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/Shaswagupta/DSA/tree/main/2220-minimum-bit-flips-to-convert-number/) | Easy |
 ## Enumeration
