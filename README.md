@@ -150,6 +150,7 @@ hello
 | ------- | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/Shaswagupta/DSA/tree/main/0023-merge-k-sorted-lists/) | Hard |
 | [0148-sort-list](https://github.com/Shaswagupta/DSA/tree/main/0148-sort-list/) | Medium |
+| [0190-reverse-bits](https://github.com/Shaswagupta/DSA/tree/main/0190-reverse-bits/) | Easy |
 | [0191-number-of-1-bits](https://github.com/Shaswagupta/DSA/tree/main/0191-number-of-1-bits/) | Easy |
 | [0215-kth-largest-element-in-an-array](https://github.com/Shaswagupta/DSA/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
 ## Sorting
@@ -299,6 +300,7 @@ hello
 | [0067-add-binary](https://github.com/Shaswagupta/DSA/tree/main/0067-add-binary/) | Medium |
 | [0078-subsets](https://github.com/Shaswagupta/DSA/tree/main/0078-subsets/) | Medium |
 | [0137-single-number-ii](https://github.com/Shaswagupta/DSA/tree/main/0137-single-number-ii/) | Medium |
+| [0190-reverse-bits](https://github.com/Shaswagupta/DSA/tree/main/0190-reverse-bits/) | Easy |
 | [0191-number-of-1-bits](https://github.com/Shaswagupta/DSA/tree/main/0191-number-of-1-bits/) | Easy |
 | [0260-single-number-iii](https://github.com/Shaswagupta/DSA/tree/main/0260-single-number-iii/) | Medium |
 | [0342-power-of-four](https://github.com/Shaswagupta/DSA/tree/main/0342-power-of-four/) | Easy |
