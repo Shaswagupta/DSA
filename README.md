@@ -49,6 +49,7 @@ hello
 | [1619-mean-of-array-after-removing-some-elements](https://github.com/Shaswagupta/DSA/tree/main/1619-mean-of-array-after-removing-some-elements/) | Easy |
 | [1636-sort-array-by-increasing-frequency](https://github.com/Shaswagupta/DSA/tree/main/1636-sort-array-by-increasing-frequency/) | Easy |
 | [1672-richest-customer-wealth](https://github.com/Shaswagupta/DSA/tree/main/1672-richest-customer-wealth/) | Easy |
+| [1835-find-xor-sum-of-all-pairs-bitwise-and](https://github.com/Shaswagupta/DSA/tree/main/1835-find-xor-sum-of-all-pairs-bitwise-and/) | Hard |
 | [1929-concatenation-of-array](https://github.com/Shaswagupta/DSA/tree/main/1929-concatenation-of-array/) | Easy |
 | [2549-count-distinct-numbers-on-board](https://github.com/Shaswagupta/DSA/tree/main/2549-count-distinct-numbers-on-board/) | Easy |
 | [2553-separate-the-digits-in-an-array](https://github.com/Shaswagupta/DSA/tree/main/2553-separate-the-digits-in-an-array/) | Easy |
@@ -109,6 +110,7 @@ hello
 | [1447-simplified-fractions](https://github.com/Shaswagupta/DSA/tree/main/1447-simplified-fractions/) | Medium |
 | [1486-xor-operation-in-an-array](https://github.com/Shaswagupta/DSA/tree/main/1486-xor-operation-in-an-array/) | Easy |
 | [1688-count-of-matches-in-tournament](https://github.com/Shaswagupta/DSA/tree/main/1688-count-of-matches-in-tournament/) | Easy |
+| [1835-find-xor-sum-of-all-pairs-bitwise-and](https://github.com/Shaswagupta/DSA/tree/main/1835-find-xor-sum-of-all-pairs-bitwise-and/) | Hard |
 | [1903-largest-odd-number-in-string](https://github.com/Shaswagupta/DSA/tree/main/1903-largest-odd-number-in-string/) | Easy |
 | [2235-add-two-integers](https://github.com/Shaswagupta/DSA/tree/main/2235-add-two-integers/) | Easy |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/Shaswagupta/DSA/tree/main/2520-count-the-digits-that-divide-a-number/) | Easy |
@@ -317,6 +319,7 @@ hello
 | [0645-set-mismatch](https://github.com/Shaswagupta/DSA/tree/main/0645-set-mismatch/) | Easy |
 | [0693-binary-number-with-alternating-bits](https://github.com/Shaswagupta/DSA/tree/main/0693-binary-number-with-alternating-bits/) | Easy |
 | [1486-xor-operation-in-an-array](https://github.com/Shaswagupta/DSA/tree/main/1486-xor-operation-in-an-array/) | Easy |
+| [1835-find-xor-sum-of-all-pairs-bitwise-and](https://github.com/Shaswagupta/DSA/tree/main/1835-find-xor-sum-of-all-pairs-bitwise-and/) | Hard |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/Shaswagupta/DSA/tree/main/2220-minimum-bit-flips-to-convert-number/) | Easy |
 ## Enumeration
 | Problem Name | Difficulty |
