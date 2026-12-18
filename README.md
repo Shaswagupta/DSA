@@ -86,6 +86,7 @@ hello
 | [1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence](https://github.com/Shaswagupta/DSA/tree/main/1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence/) | Easy |
 | [1721-swapping-nodes-in-a-linked-list](https://github.com/Shaswagupta/DSA/tree/main/1721-swapping-nodes-in-a-linked-list/) | Medium |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/Shaswagupta/DSA/tree/main/2095-delete-the-middle-node-of-a-linked-list/) | Medium |
+| [4030-check-ascii-palindromic](https://github.com/Shaswagupta/DSA/tree/main/4030-check-ascii-palindromic/) | Easy |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -306,6 +307,7 @@ hello
 | [2325-decode-the-message](https://github.com/Shaswagupta/DSA/tree/main/2325-decode-the-message/) | Easy |
 | [3019-number-of-changing-keys](https://github.com/Shaswagupta/DSA/tree/main/3019-number-of-changing-keys/) | Easy |
 | [3986-number-of-elapsed-seconds-between-two-times](https://github.com/Shaswagupta/DSA/tree/main/3986-number-of-elapsed-seconds-between-two-times/) | Easy |
+| [4030-check-ascii-palindromic](https://github.com/Shaswagupta/DSA/tree/main/4030-check-ascii-palindromic/) | Easy |
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -325,6 +327,7 @@ hello
 | [1486-xor-operation-in-an-array](https://github.com/Shaswagupta/DSA/tree/main/1486-xor-operation-in-an-array/) | Easy |
 | [1835-find-xor-sum-of-all-pairs-bitwise-and](https://github.com/Shaswagupta/DSA/tree/main/1835-find-xor-sum-of-all-pairs-bitwise-and/) | Hard |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/Shaswagupta/DSA/tree/main/2220-minimum-bit-flips-to-convert-number/) | Easy |
+| [4030-check-ascii-palindromic](https://github.com/Shaswagupta/DSA/tree/main/4030-check-ascii-palindromic/) | Easy |
 ## Enumeration
 | Problem Name | Difficulty |
 | ------- | ------- |
