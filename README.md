@@ -126,6 +126,7 @@ hello
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/Shaswagupta/DSA/tree/main/3550-smallest-index-with-digit-sum-equal-to-index/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Shaswagupta/DSA/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3875-construct-uniform-parity-array-i](https://github.com/Shaswagupta/DSA/tree/main/3875-construct-uniform-parity-array-i/) | Easy |
+| [3986-number-of-elapsed-seconds-between-two-times](https://github.com/Shaswagupta/DSA/tree/main/3986-number-of-elapsed-seconds-between-two-times/) | Easy |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -304,6 +305,7 @@ hello
 | [1903-largest-odd-number-in-string](https://github.com/Shaswagupta/DSA/tree/main/1903-largest-odd-number-in-string/) | Easy |
 | [2325-decode-the-message](https://github.com/Shaswagupta/DSA/tree/main/2325-decode-the-message/) | Easy |
 | [3019-number-of-changing-keys](https://github.com/Shaswagupta/DSA/tree/main/3019-number-of-changing-keys/) | Easy |
+| [3986-number-of-elapsed-seconds-between-two-times](https://github.com/Shaswagupta/DSA/tree/main/3986-number-of-elapsed-seconds-between-two-times/) | Easy |
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
