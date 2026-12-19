@@ -271,6 +271,7 @@ hello
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0022-generate-parentheses](https://github.com/Shaswagupta/DSA/tree/main/0022-generate-parentheses/) | Medium |
 | [0055-jump-game](https://github.com/Shaswagupta/DSA/tree/main/0055-jump-game/) | Medium |
 | [0152-maximum-product-subarray](https://github.com/Shaswagupta/DSA/tree/main/0152-maximum-product-subarray/) | Medium |
 | [0397-integer-replacement](https://github.com/Shaswagupta/DSA/tree/main/0397-integer-replacement/) | Medium |
@@ -287,6 +288,7 @@ hello
 | [0012-integer-to-roman](https://github.com/Shaswagupta/DSA/tree/main/0012-integer-to-roman/) | Medium |
 | [0013-roman-to-integer](https://github.com/Shaswagupta/DSA/tree/main/0013-roman-to-integer/) | Easy |
 | [0020-valid-parentheses](https://github.com/Shaswagupta/DSA/tree/main/0020-valid-parentheses/) | Easy |
+| [0022-generate-parentheses](https://github.com/Shaswagupta/DSA/tree/main/0022-generate-parentheses/) | Medium |
 | [0043-multiply-strings](https://github.com/Shaswagupta/DSA/tree/main/0043-multiply-strings/) | Medium |
 | [0067-add-binary](https://github.com/Shaswagupta/DSA/tree/main/0067-add-binary/) | Medium |
 | [0151-reverse-words-in-a-string](https://github.com/Shaswagupta/DSA/tree/main/0151-reverse-words-in-a-string/) | Medium |
@@ -364,6 +366,7 @@ hello
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0020-valid-parentheses](https://github.com/Shaswagupta/DSA/tree/main/0020-valid-parentheses/) | Easy |
+| [0022-generate-parentheses](https://github.com/Shaswagupta/DSA/tree/main/0022-generate-parentheses/) | Medium |
 | [0856-score-of-parentheses](https://github.com/Shaswagupta/DSA/tree/main/0856-score-of-parentheses/) | Medium |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Shaswagupta/DSA/tree/main/0921-minimum-add-to-make-parentheses-valid/) | Medium |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Shaswagupta/DSA/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
@@ -500,6 +503,7 @@ hello
 ## Backtracking
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0022-generate-parentheses](https://github.com/Shaswagupta/DSA/tree/main/0022-generate-parentheses/) | Medium |
 | [0078-subsets](https://github.com/Shaswagupta/DSA/tree/main/0078-subsets/) | Medium |
 ## Memoization
 | Problem Name | Difficulty |
