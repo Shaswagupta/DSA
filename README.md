@@ -55,6 +55,7 @@ hello
 | [1835-find-xor-sum-of-all-pairs-bitwise-and](https://github.com/Shaswagupta/DSA/tree/main/1835-find-xor-sum-of-all-pairs-bitwise-and/) | Hard |
 | [1929-concatenation-of-array](https://github.com/Shaswagupta/DSA/tree/main/1929-concatenation-of-array/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Shaswagupta/DSA/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
+| [1962-remove-stones-to-minimize-the-total](https://github.com/Shaswagupta/DSA/tree/main/1962-remove-stones-to-minimize-the-total/) | Medium |
 | [2549-count-distinct-numbers-on-board](https://github.com/Shaswagupta/DSA/tree/main/2549-count-distinct-numbers-on-board/) | Easy |
 | [2553-separate-the-digits-in-an-array](https://github.com/Shaswagupta/DSA/tree/main/2553-separate-the-digits-in-an-array/) | Easy |
 | [2656-maximum-sum-with-exactly-k-elements](https://github.com/Shaswagupta/DSA/tree/main/2656-maximum-sum-with-exactly-k-elements/) | Easy |
@@ -216,6 +217,7 @@ hello
 | [0451-sort-characters-by-frequency](https://github.com/Shaswagupta/DSA/tree/main/0451-sort-characters-by-frequency/) | Medium |
 | [0506-relative-ranks](https://github.com/Shaswagupta/DSA/tree/main/0506-relative-ranks/) | Easy |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Shaswagupta/DSA/tree/main/1464-maximum-product-of-two-elements-in-an-array/) | Easy |
+| [1962-remove-stones-to-minimize-the-total](https://github.com/Shaswagupta/DSA/tree/main/1962-remove-stones-to-minimize-the-total/) | Medium |
 | [2974-minimum-number-game](https://github.com/Shaswagupta/DSA/tree/main/2974-minimum-number-game/) | Easy |
 ## Quickselect
 | Problem Name | Difficulty |
@@ -270,6 +272,7 @@ hello
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Shaswagupta/DSA/tree/main/0921-minimum-add-to-make-parentheses-valid/) | Medium |
 | [0954-array-of-doubled-pairs](https://github.com/Shaswagupta/DSA/tree/main/0954-array-of-doubled-pairs/) | Medium |
 | [1903-largest-odd-number-in-string](https://github.com/Shaswagupta/DSA/tree/main/1903-largest-odd-number-in-string/) | Easy |
+| [1962-remove-stones-to-minimize-the-total](https://github.com/Shaswagupta/DSA/tree/main/1962-remove-stones-to-minimize-the-total/) | Medium |
 | [2656-maximum-sum-with-exactly-k-elements](https://github.com/Shaswagupta/DSA/tree/main/2656-maximum-sum-with-exactly-k-elements/) | Easy |
 | [3684-maximize-sum-of-at-most-k-distinct-elements](https://github.com/Shaswagupta/DSA/tree/main/3684-maximize-sum-of-at-most-k-distinct-elements/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Shaswagupta/DSA/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
