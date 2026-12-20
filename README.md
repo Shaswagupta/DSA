@@ -17,6 +17,7 @@ hello
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Shaswagupta/DSA/tree/main/0153-find-minimum-in-rotated-sorted-array/) | Medium |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/Shaswagupta/DSA/tree/main/0154-find-minimum-in-rotated-sorted-array-ii/) | Hard |
 | [0164-maximum-gap](https://github.com/Shaswagupta/DSA/tree/main/0164-maximum-gap/) | Medium |
+| [0204-count-primes](https://github.com/Shaswagupta/DSA/tree/main/0204-count-primes/) | Medium |
 | [0215-kth-largest-element-in-an-array](https://github.com/Shaswagupta/DSA/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
 | [0217-contains-duplicate](https://github.com/Shaswagupta/DSA/tree/main/0217-contains-duplicate/) | Easy |
 | [0260-single-number-iii](https://github.com/Shaswagupta/DSA/tree/main/0260-single-number-iii/) | Medium |
@@ -106,6 +107,7 @@ hello
 | [0067-add-binary](https://github.com/Shaswagupta/DSA/tree/main/0067-add-binary/) | Medium |
 | [0069-sqrtx](https://github.com/Shaswagupta/DSA/tree/main/0069-sqrtx/) | Easy |
 | [0202-happy-number](https://github.com/Shaswagupta/DSA/tree/main/0202-happy-number/) | Easy |
+| [0204-count-primes](https://github.com/Shaswagupta/DSA/tree/main/0204-count-primes/) | Medium |
 | [0258-add-digits](https://github.com/Shaswagupta/DSA/tree/main/0258-add-digits/) | Easy |
 | [0292-nim-game](https://github.com/Shaswagupta/DSA/tree/main/0292-nim-game/) | Easy |
 | [0326-power-of-three](https://github.com/Shaswagupta/DSA/tree/main/0326-power-of-three/) | Easy |
@@ -349,6 +351,7 @@ hello
 ## Enumeration
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0204-count-primes](https://github.com/Shaswagupta/DSA/tree/main/0204-count-primes/) | Medium |
 | [3345-smallest-divisible-digit-product-i](https://github.com/Shaswagupta/DSA/tree/main/3345-smallest-divisible-digit-product-i/) | Easy |
 | [3745-maximize-expression-of-three-elements](https://github.com/Shaswagupta/DSA/tree/main/3745-maximize-expression-of-three-elements/) | Easy |
 ## String Matching
@@ -433,6 +436,7 @@ hello
 ## Number Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0204-count-primes](https://github.com/Shaswagupta/DSA/tree/main/0204-count-primes/) | Medium |
 | [0258-add-digits](https://github.com/Shaswagupta/DSA/tree/main/0258-add-digits/) | Easy |
 | [1447-simplified-fractions](https://github.com/Shaswagupta/DSA/tree/main/1447-simplified-fractions/) | Medium |
 ## Floyd's Cycle Finding Algorithm
@@ -535,4 +539,16 @@ hello
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0225-implement-stack-using-queues](https://github.com/Shaswagupta/DSA/tree/main/0225-implement-stack-using-queues/) | Easy |
+## Primality Test
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0204-count-primes](https://github.com/Shaswagupta/DSA/tree/main/0204-count-primes/) | Medium |
+## Sieve Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0204-count-primes](https://github.com/Shaswagupta/DSA/tree/main/0204-count-primes/) | Medium |
+## Prime Number Sieve
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0204-count-primes](https://github.com/Shaswagupta/DSA/tree/main/0204-count-primes/) | Medium |
 <!---LeetCode Topics End-->
