@@ -136,6 +136,7 @@ hello
 | [3345-smallest-divisible-digit-product-i](https://github.com/Shaswagupta/DSA/tree/main/3345-smallest-divisible-digit-product-i/) | Easy |
 | [3536-maximum-product-of-two-digits](https://github.com/Shaswagupta/DSA/tree/main/3536-maximum-product-of-two-digits/) | Easy |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/Shaswagupta/DSA/tree/main/3550-smallest-index-with-digit-sum-equal-to-index/) | Easy |
+| [3658-gcd-of-odd-and-even-sums](https://github.com/Shaswagupta/DSA/tree/main/3658-gcd-of-odd-and-even-sums/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Shaswagupta/DSA/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3871-count-commas-in-range-ii](https://github.com/Shaswagupta/DSA/tree/main/3871-count-commas-in-range-ii/) | Medium |
 | [3875-construct-uniform-parity-array-i](https://github.com/Shaswagupta/DSA/tree/main/3875-construct-uniform-parity-array-i/) | Easy |
@@ -447,6 +448,7 @@ hello
 | [0204-count-primes](https://github.com/Shaswagupta/DSA/tree/main/0204-count-primes/) | Medium |
 | [0258-add-digits](https://github.com/Shaswagupta/DSA/tree/main/0258-add-digits/) | Easy |
 | [1447-simplified-fractions](https://github.com/Shaswagupta/DSA/tree/main/1447-simplified-fractions/) | Medium |
+| [3658-gcd-of-odd-and-even-sums](https://github.com/Shaswagupta/DSA/tree/main/3658-gcd-of-odd-and-even-sums/) | Easy |
 ## Floyd's Cycle Finding Algorithm
 | Problem Name | Difficulty |
 | ------- | ------- |
