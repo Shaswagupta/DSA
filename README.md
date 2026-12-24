@@ -111,6 +111,7 @@ hello
 | [0204-count-primes](https://github.com/Shaswagupta/DSA/tree/main/0204-count-primes/) | Medium |
 | [0258-add-digits](https://github.com/Shaswagupta/DSA/tree/main/0258-add-digits/) | Easy |
 | [0292-nim-game](https://github.com/Shaswagupta/DSA/tree/main/0292-nim-game/) | Easy |
+| [0319-bulb-switcher](https://github.com/Shaswagupta/DSA/tree/main/0319-bulb-switcher/) | Medium |
 | [0326-power-of-three](https://github.com/Shaswagupta/DSA/tree/main/0326-power-of-three/) | Easy |
 | [0342-power-of-four](https://github.com/Shaswagupta/DSA/tree/main/0342-power-of-four/) | Easy |
 | [0412-fizz-buzz](https://github.com/Shaswagupta/DSA/tree/main/0412-fizz-buzz/) | Easy |
@@ -459,6 +460,7 @@ hello
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0292-nim-game](https://github.com/Shaswagupta/DSA/tree/main/0292-nim-game/) | Easy |
+| [0319-bulb-switcher](https://github.com/Shaswagupta/DSA/tree/main/0319-bulb-switcher/) | Medium |
 ## Minimax
 | Problem Name | Difficulty |
 | ------- | ------- |
