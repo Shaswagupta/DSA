@@ -340,6 +340,7 @@ hello
 | [2325-decode-the-message](https://github.com/Shaswagupta/DSA/tree/main/2325-decode-the-message/) | Easy |
 | [2390-removing-stars-from-a-string](https://github.com/Shaswagupta/DSA/tree/main/2390-removing-stars-from-a-string/) | Medium |
 | [3019-number-of-changing-keys](https://github.com/Shaswagupta/DSA/tree/main/3019-number-of-changing-keys/) | Easy |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Shaswagupta/DSA/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3986-number-of-elapsed-seconds-between-two-times](https://github.com/Shaswagupta/DSA/tree/main/3986-number-of-elapsed-seconds-between-two-times/) | Easy |
 | [4030-check-ascii-palindromic](https://github.com/Shaswagupta/DSA/tree/main/4030-check-ascii-palindromic/) | Easy |
 ## Bit Manipulation
@@ -396,6 +397,7 @@ hello
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Shaswagupta/DSA/tree/main/1047-remove-all-adjacent-duplicates-in-string/) | Easy |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Shaswagupta/DSA/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
 | [2390-removing-stars-from-a-string](https://github.com/Shaswagupta/DSA/tree/main/2390-removing-stars-from-a-string/) | Medium |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Shaswagupta/DSA/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Bracket Sequences
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -451,6 +453,7 @@ hello
 | [2549-count-distinct-numbers-on-board](https://github.com/Shaswagupta/DSA/tree/main/2549-count-distinct-numbers-on-board/) | Easy |
 | [2553-separate-the-digits-in-an-array](https://github.com/Shaswagupta/DSA/tree/main/2553-separate-the-digits-in-an-array/) | Easy |
 | [2974-minimum-number-game](https://github.com/Shaswagupta/DSA/tree/main/2974-minimum-number-game/) | Easy |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Shaswagupta/DSA/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Number Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
