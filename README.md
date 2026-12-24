@@ -325,6 +325,7 @@ hello
 | [1903-largest-odd-number-in-string](https://github.com/Shaswagupta/DSA/tree/main/1903-largest-odd-number-in-string/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Shaswagupta/DSA/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2325-decode-the-message](https://github.com/Shaswagupta/DSA/tree/main/2325-decode-the-message/) | Easy |
+| [2390-removing-stars-from-a-string](https://github.com/Shaswagupta/DSA/tree/main/2390-removing-stars-from-a-string/) | Medium |
 | [3019-number-of-changing-keys](https://github.com/Shaswagupta/DSA/tree/main/3019-number-of-changing-keys/) | Easy |
 | [3986-number-of-elapsed-seconds-between-two-times](https://github.com/Shaswagupta/DSA/tree/main/3986-number-of-elapsed-seconds-between-two-times/) | Easy |
 | [4030-check-ascii-palindromic](https://github.com/Shaswagupta/DSA/tree/main/4030-check-ascii-palindromic/) | Easy |
@@ -380,6 +381,7 @@ hello
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Shaswagupta/DSA/tree/main/0921-minimum-add-to-make-parentheses-valid/) | Medium |
 | [1019-next-greater-node-in-linked-list](https://github.com/Shaswagupta/DSA/tree/main/1019-next-greater-node-in-linked-list/) | Medium |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Shaswagupta/DSA/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
+| [2390-removing-stars-from-a-string](https://github.com/Shaswagupta/DSA/tree/main/2390-removing-stars-from-a-string/) | Medium |
 ## Bracket Sequences
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -431,6 +433,7 @@ hello
 | [1688-count-of-matches-in-tournament](https://github.com/Shaswagupta/DSA/tree/main/1688-count-of-matches-in-tournament/) | Easy |
 | [1929-concatenation-of-array](https://github.com/Shaswagupta/DSA/tree/main/1929-concatenation-of-array/) | Easy |
 | [2181-merge-nodes-in-between-zeros](https://github.com/Shaswagupta/DSA/tree/main/2181-merge-nodes-in-between-zeros/) | Medium |
+| [2390-removing-stars-from-a-string](https://github.com/Shaswagupta/DSA/tree/main/2390-removing-stars-from-a-string/) | Medium |
 | [2549-count-distinct-numbers-on-board](https://github.com/Shaswagupta/DSA/tree/main/2549-count-distinct-numbers-on-board/) | Easy |
 | [2553-separate-the-digits-in-an-array](https://github.com/Shaswagupta/DSA/tree/main/2553-separate-the-digits-in-an-array/) | Easy |
 | [2974-minimum-number-game](https://github.com/Shaswagupta/DSA/tree/main/2974-minimum-number-game/) | Easy |
