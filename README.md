@@ -341,6 +341,7 @@ hello
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Shaswagupta/DSA/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2325-decode-the-message](https://github.com/Shaswagupta/DSA/tree/main/2325-decode-the-message/) | Easy |
 | [2390-removing-stars-from-a-string](https://github.com/Shaswagupta/DSA/tree/main/2390-removing-stars-from-a-string/) | Medium |
+| [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/Shaswagupta/DSA/tree/main/2914-minimum-number-of-changes-to-make-binary-string-beautiful/) | Medium |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/Shaswagupta/DSA/tree/main/3014-minimum-number-of-pushes-to-type-word-i/) | Easy |
 | [3019-number-of-changing-keys](https://github.com/Shaswagupta/DSA/tree/main/3019-number-of-changing-keys/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Shaswagupta/DSA/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
