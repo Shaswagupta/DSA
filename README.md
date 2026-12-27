@@ -100,6 +100,7 @@ hello
 | [1721-swapping-nodes-in-a-linked-list](https://github.com/Shaswagupta/DSA/tree/main/1721-swapping-nodes-in-a-linked-list/) | Medium |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Shaswagupta/DSA/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/Shaswagupta/DSA/tree/main/2095-delete-the-middle-node-of-a-linked-list/) | Medium |
+| [2396-strictly-palindromic-number](https://github.com/Shaswagupta/DSA/tree/main/2396-strictly-palindromic-number/) | Medium |
 | [4030-check-ascii-palindromic](https://github.com/Shaswagupta/DSA/tree/main/4030-check-ascii-palindromic/) | Easy |
 ## Math
 | Problem Name | Difficulty |
@@ -135,6 +136,7 @@ hello
 | [1835-find-xor-sum-of-all-pairs-bitwise-and](https://github.com/Shaswagupta/DSA/tree/main/1835-find-xor-sum-of-all-pairs-bitwise-and/) | Hard |
 | [1903-largest-odd-number-in-string](https://github.com/Shaswagupta/DSA/tree/main/1903-largest-odd-number-in-string/) | Easy |
 | [2235-add-two-integers](https://github.com/Shaswagupta/DSA/tree/main/2235-add-two-integers/) | Easy |
+| [2396-strictly-palindromic-number](https://github.com/Shaswagupta/DSA/tree/main/2396-strictly-palindromic-number/) | Medium |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/Shaswagupta/DSA/tree/main/2520-count-the-digits-that-divide-a-number/) | Easy |
 | [2549-count-distinct-numbers-on-board](https://github.com/Shaswagupta/DSA/tree/main/2549-count-distinct-numbers-on-board/) | Easy |
 | [2652-sum-multiples](https://github.com/Shaswagupta/DSA/tree/main/2652-sum-multiples/) | Easy |
@@ -492,6 +494,7 @@ hello
 | ------- | ------- |
 | [0292-nim-game](https://github.com/Shaswagupta/DSA/tree/main/0292-nim-game/) | Easy |
 | [0319-bulb-switcher](https://github.com/Shaswagupta/DSA/tree/main/0319-bulb-switcher/) | Medium |
+| [2396-strictly-palindromic-number](https://github.com/Shaswagupta/DSA/tree/main/2396-strictly-palindromic-number/) | Medium |
 ## Minimax
 | Problem Name | Difficulty |
 | ------- | ------- |
