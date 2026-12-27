@@ -23,6 +23,7 @@ hello
 | [0215-kth-largest-element-in-an-array](https://github.com/Shaswagupta/DSA/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
 | [0217-contains-duplicate](https://github.com/Shaswagupta/DSA/tree/main/0217-contains-duplicate/) | Easy |
 | [0260-single-number-iii](https://github.com/Shaswagupta/DSA/tree/main/0260-single-number-iii/) | Medium |
+| [0334-increasing-triplet-subsequence](https://github.com/Shaswagupta/DSA/tree/main/0334-increasing-triplet-subsequence/) | Medium |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Shaswagupta/DSA/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
 | [0413-arithmetic-slices](https://github.com/Shaswagupta/DSA/tree/main/0413-arithmetic-slices/) | Medium |
 | [0414-third-maximum-number](https://github.com/Shaswagupta/DSA/tree/main/0414-third-maximum-number/) | Easy |
@@ -290,6 +291,7 @@ hello
 | ------- | ------- |
 | [0055-jump-game](https://github.com/Shaswagupta/DSA/tree/main/0055-jump-game/) | Medium |
 | [0179-largest-number](https://github.com/Shaswagupta/DSA/tree/main/0179-largest-number/) | Medium |
+| [0334-increasing-triplet-subsequence](https://github.com/Shaswagupta/DSA/tree/main/0334-increasing-triplet-subsequence/) | Medium |
 | [0397-integer-replacement](https://github.com/Shaswagupta/DSA/tree/main/0397-integer-replacement/) | Medium |
 | [0561-array-partition](https://github.com/Shaswagupta/DSA/tree/main/0561-array-partition/) | Easy |
 | [0605-can-place-flowers](https://github.com/Shaswagupta/DSA/tree/main/0605-can-place-flowers/) | Easy |
@@ -602,4 +604,8 @@ hello
 | ------- | ------- |
 | [0102-binary-tree-level-order-traversal](https://github.com/Shaswagupta/DSA/tree/main/0102-binary-tree-level-order-traversal/) | Medium |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Shaswagupta/DSA/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
+## Longest Increasing Subsequence
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0334-increasing-triplet-subsequence](https://github.com/Shaswagupta/DSA/tree/main/0334-increasing-triplet-subsequence/) | Medium |
 <!---LeetCode Topics End-->
