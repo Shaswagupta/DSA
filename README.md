@@ -128,6 +128,7 @@ hello
 | [0415-add-strings](https://github.com/Shaswagupta/DSA/tree/main/0415-add-strings/) | Easy |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Shaswagupta/DSA/tree/main/0453-minimum-moves-to-equal-array-elements/) | Medium |
 | [0507-perfect-number](https://github.com/Shaswagupta/DSA/tree/main/0507-perfect-number/) | Easy |
+| [0593-valid-square](https://github.com/Shaswagupta/DSA/tree/main/0593-valid-square/) | Medium |
 | [0628-maximum-product-of-three-numbers](https://github.com/Shaswagupta/DSA/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
 | [0633-sum-of-square-numbers](https://github.com/Shaswagupta/DSA/tree/main/0633-sum-of-square-numbers/) | Medium |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/Shaswagupta/DSA/tree/main/1281-subtract-the-product-and-sum-of-digits-of-an-integer/) | Easy |
@@ -635,4 +636,8 @@ hello
 | ------- | ------- |
 | [0124-binary-tree-maximum-path-sum](https://github.com/Shaswagupta/DSA/tree/main/0124-binary-tree-maximum-path-sum/) | Hard |
 | [0543-diameter-of-binary-tree](https://github.com/Shaswagupta/DSA/tree/main/0543-diameter-of-binary-tree/) | Easy |
+## Geometry
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0593-valid-square](https://github.com/Shaswagupta/DSA/tree/main/0593-valid-square/) | Medium |
 <!---LeetCode Topics End-->
