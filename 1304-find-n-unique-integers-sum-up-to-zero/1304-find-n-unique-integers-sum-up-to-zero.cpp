@@ -1,16 +1,14 @@
 class Solution {
 public:
     vector<int> sumZero(int n) {
-        int i = 1;
-        vector<int> ans;
-        if (n % 2 != 0) {
-            ans.push_back(0);
+        vector<int>res ;
+        for(int i = 1 ; i<= n /2 ; i++)
+        {
+            res.push_back(i);
+            res.push_back(-i);
         }
-        while (i <= n / 2) {
-            ans.push_back(i);
-            ans.push_back(-i);
-            i++;
-        }
-        return ans;
+        if(n % 2 != 0)
+          res.push_back(0) ;
+        return res ;
     }
 };
